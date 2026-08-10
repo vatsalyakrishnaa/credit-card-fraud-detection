@@ -41,7 +41,7 @@ An enterprise-grade, Splunk-style AI dashboard for detecting and analysing fraud
 
 ### 1. Clone the repository
 ```bash
-git clone (https://github.com/vatsalyakrishnaa/credit-card-fraud-detection)
+git clone https://github.com/vatsalyakrishnaa/credit-card-fraud-detection
 cd credit_card_fraud_detection
 ```
 
